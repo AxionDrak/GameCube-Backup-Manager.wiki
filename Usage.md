@@ -18,103 +18,109 @@ This page shows the options available in the INI file. Summarized below:
 
 | Setting | Standard Value | Description | 
 | ------- | -------------- | ----------- |
-| Language=Portuguese
-| TranslatedBy=Laete Meireles
-| TranslatorContact=laetemn@hotmail.com
-| LastUpdated=22/04/2022
-| ProgVersion=2.4.1.0
+| Language | Portuguese | Current program language. |
+| TranslatedBy | Laete Meireles | Person responsible for the translation. |
+| TranslatorContact | laetemn@hotmail.com | Email to contact the translator. |
+| LastUpdated | Release Date | Release date of the current version of the program. |
+| ProgVersion | Program Version | Current version of the program. |
 
 ## Main Configuration
 
 | Setting | Standard Value | Description | 
 | ------- | -------------- | ----------- |
-| DiscClean=True
-| DiscDelete=False
-| ExtractZip=False
-| Extract7z=False
-| ExtractRar=False
-| ExtractBZip2=False
-| ExtractSplitFile=False
-| ExtractNwb=False
-| FileSize=0
-| TemporaryFolder=C:\Program Files\gcbm\temp
+| DiscClean | True | |
+| DiscDelete | False | |
+| ExtractZip | False | |
+| Extract7z | False | |
+| ExtractRar | False | |
+| ExtractBZip2 | False | |
+| ExtractSplitFile | False | |
+| ExtractNwb | False | |
+| FileSize | 0 | |
+| TemporaryFolder | | |
 
-
-
-| Setting | Standard Value | Description | 
-| ------- | -------------- | ----------- |
-AppointmentStyle=0
-CheckMD5=False
-CheckSHA1=False
-CheckNotify=True
-NetVerify=True
-RecursiveMode=True
-SupportNkit=False
-TemporaryBuffer=False
-WindowMaximized=False
-Welcome=False
-Screensaver=False
-LoadDatabase=False
-MultipleInstances=False
+## Miscellaneous Configuration
 
 | Setting | Standard Value | Description | 
 | ------- | -------------- | ----------- |
-[TRANSFERSYSTEM]
-FST=False
-ScrubFlushSD=False
-ScrubAlign=0
-ScrubFormat=DiscEx
-ScrubFormatIndex=1
-Wipe=False
-XCopy=True
+| AppointmentStyle | 0 | |
+| CheckMD5 | False | |
+| CheckSHA1 | False | |
+| CheckNotify | True | |
+| NetVerify | True | |
+| RecursiveMode | True | |
+| SupportNkit | False | |
+| TemporaryBuffer | | |
+| WindowMaximized | False | |
+| Welcome | False | |
+| Screensaver | False | |
+| LoadDatabase | False | |
+| MultipleInstances | False | |
+
+## Transfer Settings
 
 | Setting | Standard Value | Description | 
 | ------- | -------------- | ----------- |
-[COVERS]
-DeleteCovers=False
-CoverRecursiveSearch=False
-TransferCovers=False
-WiiFlowCoverUSBLoader=False
-GXCoverUSBLoader=True
-CoverDirectoryCache=C:\Program Files\gcbm\covers\cache
-GXCoverDirectoryDisc=
-GXCoverDirectory2D=
-GXCoverDirectory3D=
-GXCoverDirectoryFull=
+| FST | False | |
+| ScrubFlushSD | False | |
+| ScrubAlign | | |
+| ScrubFormat | DiscEx | |
+| ScrubFormatIndex | 1 | |
+| Wipe | False | |
+| XCopy | True | |
+
+## Cover Settings
 
 | Setting | Standard Value | Description | 
 | ------- | -------------- | ----------- |
-[TITLES]
-GameCustomTitles=False
-GameTdbTitles=False
-GameInternalName=False
-GameXmlName=True
-LocationTitles=%APP%\titles.txt
-LocationCustomTitles=%APP%\custom-titles.txt
-TitleLanguage=0
+| DeleteCovers | False | |
+| CoverRecursiveSearch | False | |
+| TransferCovers |  | |
+| WiiFlowCoverUSBLoader | False | |
+| GXCoverUSBLoader | True | |
+| CoverDirectoryCache | | | 
+| GXCoverDirectoryDisc | | |
+| GXCoverDirectory2D | | |
+| GXCoverDirectory3D | | |
+| GXCoverDirectoryFull | | |
+
+## Title Settings
 
 | Setting | Standard Value | Description | 
 | ------- | -------------- | ----------- |
-[UPDATES]
-UpdateVerifyStart=True
-UpdateBetaChannel=False
-UpdateFileLog=False
-UpdateServerProxy=False
-ServerProxy=
-UserProxy=
-PassProxy=
-VerificationInterval=0
+| GameCustomTitles | False | |
+| GameTdbTitles | False | |
+| GameInternalName | False | |
+| GameXmlName | True | |
+| LocationTitles | %APP%\titles.txt | |
+| LocationCustomTitles | %APP%\custom-titles.txt | |
+| TitleLanguage | 0 | |
+
+## Updates Settings
 
 | Setting | Standard Value | Description | 
 | ------- | -------------- | ----------- |
-[MANAGERLOG]
-LogLevel=0
-LogSystemConsole=False
-LogDebugConsole=False
-LogWindow=False
-LogFile=True
+| UpdateVerifyStart | True | |
+| UpdateBetaChannel | False | |
+| UpdateFileLog | False | |
+| UpdateServerProxy | False | |
+| ServerProxy | | |
+| UserProxy | | |
+| PassProxy | | |
+| VerificationInterval=0 | |
+
+## Log Settings
 
 | Setting | Standard Value | Description | 
 | ------- | -------------- | ----------- |
-[LANGUAGE]
-ConfigLanguage=0
+| LogLevel | 0 | |
+| LogSystemConsole | False | |
+| LogDebugConsole | False | |
+| LogWindow | False | |
+| LogFile | True | |
+
+## Language Settings
+
+| Setting | Standard Value | Description | 
+| ------- | -------------- | ----------- |
+| ConfigLanguage | 0 | |
