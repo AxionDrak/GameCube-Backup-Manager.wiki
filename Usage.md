@@ -100,13 +100,13 @@ This page shows the options available in the INI file. Summarized below:
 
 | Setting | Standard Value | Description | 
 | ------- | -------------- | ----------- |
-| UpdateVerifyStart | True | |
-| UpdateBetaChannel | False | |
-| UpdateFileLog | False | |
-| UpdateServerProxy | False | |
-| ServerProxy | | |
-| UserProxy | | |
-| PassProxy | | |
+| UpdateVerifyStart | False | Enables checking for new updates while the program is running. |
+| UpdateBetaChannel | False | Enables checking for new updates in the Beta channel while the program is running. |
+| UpdateFileLog | False | Writes the changes made by the update to the log file. |
+| UpdateServerProxy | False | Enables the use of a proxy server to connect to the internet. |
+| ServerProxy | - | Proxy server address. |
+| UserProxy | - | Proxy server user. |
+| PassProxy | - | Proxy server password. |
 | VerificationInterval | 0 | Sets the interval for polling for updates. The available values are: **(0) 5 minutes**, **(1) 10 minutes**, **(2) 15 minutes**, **(3) 30 minutes**, **(4) 1 hour**, **(5) 2 hours**, **(6) 3 hours**, **(7) 4 hours** |
 
 ## Log Settings [MANAGERLOG]
