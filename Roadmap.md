@@ -12,7 +12,7 @@ The following features are currently planned. This list will change over time as
 + Image building / modification (for modders)
 + Plus anything else people suggest that is a fit
 
-##Out of Scope Features
+## Out of Scope Features
 
 GameCube Backup Manager may share features with other tools, but it is not:
 
