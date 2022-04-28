@@ -14,17 +14,17 @@ Running the gcbm[.exe] app for the first time with the default config should pri
 
 This page shows the options available in the INI file. Summarized below:
 
-## Identification Header
+## Identification Header [GCBM]
 
-| Setting | Standard Value | Description | 
-| ------- | -------------- | ----------- |
-| Language | Portuguese | Current program language. |
-| TranslatedBy | Laete Meireles | Person responsible for the translation. |
-| TranslatorContact | laetemn@hotmail.com | Email to contact the translator. |
-| LastUpdated | Release Date | Release date of the current version of the program. |
-| ProgVersion | Program Version | Current version of the program. |
+| Setting | Description | 
+| ------- | ----------- |
+| Language | Current program language. |
+| TranslatedBy | Person responsible for the translation. |
+| TranslatorContact | Email to contact the translator. |
+| LastUpdated | Release date of the current version of the program. |
+| ProgVersion | Current version of the program. |
 
-## Main Configuration
+## Main Configuration [GENERAL]
 
 | Setting | Standard Value | Description | 
 | ------- | -------------- | ----------- |
@@ -39,7 +39,7 @@ This page shows the options available in the INI file. Summarized below:
 | FileSize | 0 | |
 | TemporaryFolder | | |
 
-## Miscellaneous Configuration
+## Miscellaneous Configuration [SEVERAL]
 
 | Setting | Standard Value | Description | 
 | ------- | -------------- | ----------- |
@@ -57,7 +57,7 @@ This page shows the options available in the INI file. Summarized below:
 | LoadDatabase | False | |
 | MultipleInstances | False | |
 
-## Transfer Settings
+## Transfer Settings [TRANSFERSYSTEM]
 
 | Setting | Standard Value | Description | 
 | ------- | -------------- | ----------- |
@@ -69,7 +69,7 @@ This page shows the options available in the INI file. Summarized below:
 | Wipe | False | |
 | XCopy | True | |
 
-## Cover Settings
+## Cover Settings [COVERS]
 
 | Setting | Standard Value | Description | 
 | ------- | -------------- | ----------- |
@@ -84,7 +84,7 @@ This page shows the options available in the INI file. Summarized below:
 | GXCoverDirectory3D | | |
 | GXCoverDirectoryFull | | |
 
-## Title Settings
+## Title Settings [TITLES]
 
 | Setting | Standard Value | Description | 
 | ------- | -------------- | ----------- |
@@ -96,7 +96,7 @@ This page shows the options available in the INI file. Summarized below:
 | LocationCustomTitles | %APP%\custom-titles.txt | |
 | TitleLanguage | 0 | |
 
-## Updates Settings
+## Updates Settings [UPDATES]
 
 | Setting | Standard Value | Description | 
 | ------- | -------------- | ----------- |
@@ -107,20 +107,20 @@ This page shows the options available in the INI file. Summarized below:
 | ServerProxy | | |
 | UserProxy | | |
 | PassProxy | | |
-| VerificationInterval=0 | |
+| VerificationInterval | 0 | Sets the interval for polling for updates. The available values are: **(0) 5 minutes**, **(1) 10 minutes**, **(2) 15 minutes**, **(3) 30 minutes**, **(4) 1 hour**, **(5) 2 hours**, **(6) 3 hours**, **(7) 4 hours** |
 
-## Log Settings
-
-| Setting | Standard Value | Description | 
-| ------- | -------------- | ----------- |
-| LogLevel | 0 | |
-| LogSystemConsole | False | |
-| LogDebugConsole | False | |
-| LogWindow | False | |
-| LogFile | True | |
-
-## Language Settings
+## Log Settings [MANAGERLOG]
 
 | Setting | Standard Value | Description | 
 | ------- | -------------- | ----------- |
-| ConfigLanguage | 0 | |
+| LogLevel | 0 | Defines the level of detail for LOG records. The available values are: **Informative (0)**, with some details. **Summarized (1)**, without details. **Complete (2)**, Complete, lots of information, recommended for developers.
+| LogSystemConsole | False | Displays error data in the terminal window. |
+| LogDebugConsole | False | Displays debug data in the terminal window. |
+| LogWindow | False | Displays the operations data in the LOG window. |
+| LogFile | True | Writes the LOG window data to a file (gcbm.log). |
+
+## Language Settings [LANGUAGE]
+
+| Setting | Standard Value | Description | 
+| ------- | -------------- | ----------- |
+| ConfigLanguage | 0 | Defines which language will be used by the program. The default language is Brazilian Portuguese. |
