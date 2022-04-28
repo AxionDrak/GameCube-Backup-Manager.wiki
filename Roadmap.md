@@ -1,4 +1,4 @@
-The purpose of GameCube Backup Manager is to cover features of useful tools used to process and manipulate game images. Tools that convert, scan, extract, correct, edit, etc.
+The purpose of GameCube Backup Manager is to cover features of useful tools used to process and manipulate game images.
 
 ## In Scope Features
 
